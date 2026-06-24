@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+*.crx
+*.zip
+*.rar
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+chrome-extension://
